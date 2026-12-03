@@ -1,0 +1,18 @@
+# Original third-party data (obtain separately; do not commit)
+/2018Floor*.csv.zip
+/2019Floor*.csv.zip
+/csv-only.tar.gz
+/LBNL_FDD_Data_Sets_RTU_all_3.zip
+**/enernoc_input/
+/figure_scripts/worked_replay_native.csv
+/figure_scripts/worked_replay_reports.csv
+/figure_scripts/enernoc_example.csv
+/figure_scripts/rtu_example_traces.csv
+# Local environments and generated caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log

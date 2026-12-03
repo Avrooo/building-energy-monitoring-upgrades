@@ -1,0 +1,9 @@
+policy,selected,original_avg_success,original_individual_success,all_group_success,queries,success_given_selection,net_all_group_success
+B3_actionable,51,36,20,0,128,0.0,0
+B4_robust,44,32,19,0,128,0.0,0
+P_oracle,44,32,19,0,128,0.0,0
+circuit_portfolio,20,15,4,4,128,0.2,4
+group_average,22,22,10,2,128,0.09090909090909091,2
+original_individual,38,26,22,6,128,0.15789473684210525,6
+worst_group,9,9,8,7,128,0.7777777777777778,7
+worst_group_uncertainty,0,0,0,0,128,,0

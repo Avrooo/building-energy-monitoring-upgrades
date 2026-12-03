@@ -1,0 +1,9 @@
+channel
+z1_Light(kW)
+z1_Plug(kW)
+z2_AC1(kW)
+z2_AC2(kW)
+z2_Light(kW)
+z3_Light(kW)
+z3_Plug(kW)
+z4_Light(kW)

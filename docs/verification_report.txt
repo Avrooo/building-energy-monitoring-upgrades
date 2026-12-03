@@ -1,0 +1,5 @@
+PASS: protocol digests
+PASS: 52,992 paired scenarios, gross/signed contrasts and 97/100 site result
+PASS: 7,328 unit-month policies comply with their quota
+PASS: all 1,059,840 delayed outcomes, 150 summary cells, original zero-delay agreement and monotonicity
+Archived evidence checks completed. No raw-data model retraining was performed.

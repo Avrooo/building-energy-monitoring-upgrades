@@ -1,0 +1,16 @@
+strategy,regime,queries,selected,success,net_success,energy_violations,workload_violations,unnecessarily_fine,missed_feasible
+B1_event,all,128,56,32,28,24,0,2,0
+B2_energy,all,128,88,16,12,72,12,0,0
+B3_actionable,all,128,51,36,32,15,1,2,0
+B4_robust,all,128,44,32,26,8,4,1,4
+P_oracle,all,128,44,32,26,8,4,1,4
+B1_event,long,64,36,28,24,8,0,0,0
+B1_event,short,64,20,4,4,16,0,2,0
+B2_energy,long,64,52,16,12,36,4,0,0
+B2_energy,short,64,36,0,0,36,8,0,0
+B3_actionable,long,64,40,28,24,12,1,0,0
+B3_actionable,short,64,11,8,8,3,0,2,0
+B4_robust,long,64,39,27,21,8,4,0,0
+B4_robust,short,64,5,5,5,0,0,1,4
+P_oracle,long,64,39,27,21,8,4,0,0
+P_oracle,short,64,5,5,5,0,0,1,4

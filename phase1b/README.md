@@ -1,0 +1,28 @@
+# Phase I-B final development audit
+
+## Reproduction
+Place the original `2018Floor1.csv.zip` at the archive root (not redistributed here). The included `phase1/audit.csv` and `phase1/events.csv` are unchanged dependencies from Phase I. From the archive root run `python phase1b/run.py`, then `python phase1b/matched.py`. Python dependencies: numpy, pandas, scikit-learn. `run.py` gained an optional task flag after the primary run to support the separate retrospective sensitivity; default execution is unchanged. The hashed protocol predates the primary run. The retrospective analysis is an explicitly post-protocol supplement, not independent validation. Results are generated with deterministic seeds and fixed HGB settings (55 iterations, 15 leaves, seed 1). All historical periods remain development data.
+
+## Results and decisions
+- E09: 102 readings flagged across all 11 channels by a training-derived heuristic; 2 of 2304 original scenarios excluded to preserve common target support. Standard contextual results differ by at most 0.54 percentage points between raw and masked data across duration regimes/intervals. Meter ratings and the cause of outliers are not available; this does not establish physical invalidity.
+- E10: 5 detector variants. Retrospectively matched mean background notification workloads at nominal 1/day range from 0.959 to 0.998/day across model/interval combinations. For short events at 5 min, median 37.96%, calendar mean 46.60%, calendar quantile 52.03%, peer mean 59.45%, peer quantile 65.71% gross attributed actionable energy. For this development dataset both peer context and quantile prediction help; no universal superiority or prospective proof.
+- E11: 2000 randomized replay checks against full-stream replay, including signed score changes, passed. Gross newly timed notifications are not necessarily the first intervention opportunity; signed paired first-notification remaining-energy difference is a separate sensitivity. For long events at 5 min under masked/conservative policy, gross 82.73%, strict 67.10%, signed incremental 71.78%. Background alarms are unlabeled and a notification may not lead to correct corrective action. Signed net can be negative; it is not the nonnegative decomposition's actionable term. No causal savings claims.
+- E12: conservative October-only thresholds reduce average development notifications; 29/32 contextual model/circuit/interval configurations meet mean <=1/day vs 11/32 standard. Weekly violations persist. Retrospective matched results do not establish prospective compliance. Reporting interval end is assumed to equal availability time, and no extra transport/processing latency is modeled.
+- E13: 576 operationally motivated stress scenarios plus 192 matched single-target and 192 target-plus-peer scenarios. Peer stress recalculates prediction with modified same-report peer measurements. Target-only energy is accounted for. At 5 min short events, contextual gross actionable energy 55.5% single vs 48.4% correlated; at 60 min long events 61.8% vs 50.1%. These are additive synthetic analogues, not validated HVAC physics or independently measured faults. Shared perturbation chosen via training correlation, not an exhaustive network fault model.
+- E14: 1000 paired circular block resamples for each of 3, 7, 14-day lengths. Under masked conservative policy, short-event meter minus detector loss positive at 30 and 60 min, negative at 5 and 15 min across these bootstrap lengths. At 15 min the retrospective matched workload point estimate is near zero, so no universal transition. All uncertainty is conditional on the fixed training fit, one building and chosen scenario distribution. Event onset-day resampling does not fully model longer dependencies or between-building variation.
+
+## Decision
+Phase I development complete; conditional GO to Phase II protocol development, with external confirmation essential. Freeze both gross actionable and signed net sensitivity; preserve duration stratification, report workload constraints and abstain from confident decisions near boundaries. Oracle bounds assume interval-only reporting, synchronous measurements, no anticipatory information and immediate intervention unless a delay is specified. A target below the optimistic oracle is not necessarily practically achievable. If actual performance is known for all configurations, the oracle is logically redundant for feasibility filtering; Phase II must evaluate pretraining screening or upgrade diagnosis, not claim automatic improvements. No acceptance guarantee.
+
+## Literature informing methodology
+- Frank et al. (2019), https://escholarship.org/uc/item/12h103jv
+- Lin et al. (2020), https://doi.org/10.1016/j.buildenv.2019.106505
+- CU-BEMS (2020), https://doi.org/10.1038/s41597-020-00582-3
+- Zhong et al. (2026), https://doi.org/10.3390/app16115450
+- Addressing methodological challenges in time series anomaly detection (2026), https://doi.org/10.1007/s10994-026-07183-y
+- A problem-oriented taxonomy of evaluation metrics (2026), https://www.sciencedirect.com/science/article/pii/S0925231226019454
+- Contextual building anomaly detection (2026), https://www.sciencedirect.com/science/article/pii/S0378778826010479
+- HVAC fault aggregation (2025), https://doi.org/10.1016/j.enbuild.2025.115593
+- Smart building data integrity (2025), https://doi.org/10.1016/j.enbuild.2025.115586
+- Multiple simultaneous faults (2025), https://doi.org/10.1016/j.buildenv.2025.112671
+These are methodological inspirations, not claims of exact algorithm reproduction. Some literature was inspected through abstracts/excerpts. The narrow novelty is not certified unprecedented.

@@ -1,0 +1,2 @@
+family,unit,channel,training_coverage,q95,evaluation_coverage,eligible
+EnerNOC,391,site,0.9999618437118437,365.5224,0.9988662131519275,True

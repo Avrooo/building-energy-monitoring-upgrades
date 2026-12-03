@@ -1,0 +1,7 @@
+family,unit,normal_days,train_days,cal_days,test_days,fault_days
+ORNL,Fall_2020,8,4,4,0,12
+ORNL,Spring_2021,2,1,1,0,12
+ORNL,Summer_2021,2,1,1,0,12
+ORNL,Winter_2022,2,1,1,0,12
+Field,Site1,51,25,13,13,59
+Field,Site2,180,90,45,45,28

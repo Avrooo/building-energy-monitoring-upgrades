@@ -1,0 +1,12 @@
+dataset,csv_files,power_channels,resolution,notes
+CU-BEMS floor 1,1,11,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 2,1,36,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 3,1,29,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 4,1,29,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 5,1,29,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 6,1,29,1-minute nominal; header inspected,2019 measurements
+CU-BEMS floor 7,1,29,1-minute nominal; header inspected,2019 measurements
+EnerNOC,100,1,5-minute nominal; archive README,anonymized kWh
+Field RTU,4,varies,not fully audited,RTU fault archive
+ORNL_RTU,52,varies,not fully audited,RTU fault archive
+Simulated RTU,25,varies,not fully audited,RTU fault archive

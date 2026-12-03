@@ -1,0 +1,10 @@
+Primary rows: 260960
+Energy conservation maximum absolute error: 3.410605131648481e-13 kWh
+Oracle bound violations: 0
+Monotonic intervention-delay check: passed
+192 correlated scenario pairs matched on target energy and start: passed
+2000 randomized replay checks: passed (run log)
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+numpy 2.3.5
+pandas 2.2.3
+scikit-learn 1.8.0
